@@ -1,0 +1,6 @@
+{
+  "name": "Trama & Uncinetto",
+  "description": "Base tecnica completa per creazione borse all'uncinetto, porta cellulari, portafogli, cesti, addobbi e bigiotteria con schemi, materiali, costi finali e guida alla cura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
